@@ -57,7 +57,7 @@ class MainActivity : AppCompatActivity() {
         if (uri != null && saveImage(entry, uri)) refreshList()
     }
 
-    private val pickMany = registerForActivityResult(ActivityResultContracts.GetMultipleContents()) { uris ->
+    private val pickMany = registerForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
         importMany(uris)
     }
 
@@ -82,7 +82,7 @@ class MainActivity : AppCompatActivity() {
             adapter = this@MainActivity.adapter
         }
 
-        findViewById<Button>(R.id.btnImport).setOnClickListener { pickMany.launch("image/*") }
+        findViewById<Button>(R.id.btnImport).setOnClickListener { pickMany.launch(arrayOf("image/*")) }
         findViewById<Button>(R.id.btnCreate).setOnClickListener { startPinning() }
         btnSkip.setOnClickListener { pinNext() }
 
