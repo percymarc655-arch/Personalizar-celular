@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <ImageView
+        android:id="@+id/imgOrig"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:contentDescription="Ícono actual" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:text="→" />
+
+    <ImageView
+        android:id="@+id/imgCustom"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:contentDescription="Ícono nuevo" />
+
+    <TextView
+        android:id="@+id/label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:paddingStart="12dp"
+        android:paddingEnd="8dp"
+        android:singleLine="true"
+        android:textSize="16sp" />
+
+    <ImageButton
+        android:id="@+id/btnClear"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Quitar imagen"
+        android:src="@android:drawable/ic_menu_close_clear_cancel" />
+</LinearLayout>
