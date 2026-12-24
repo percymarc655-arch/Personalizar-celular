@@ -2,8 +2,8 @@
 
 Kotlin · Jetpack Compose · Material 3 · Android 8.0+ (objetivo API 35, pensado para Android 14).
 
-> Estado: la lógica de `core/Logic.kt` se probó con JUnit. El código Android **no se ha compilado
-> ni probado en un dispositivo** todavía.
+> Estado: compila en GitHub Actions y pasa las pruebas de `core/Logic.kt`. **Todavía no se ha
+> probado en un dispositivo.**
 
 ## Obtener el APK
 
